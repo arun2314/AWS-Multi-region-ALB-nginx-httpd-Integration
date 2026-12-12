@@ -134,7 +134,7 @@ Allow the configured health check port from the ALB if it differs from the appli
 
 ## Project Screenshots
 
-The [screenshot checklist](screenshots/README.md) covers the AWS configuration and browser results.
+The [screenshot checklist](Images) covers the AWS configuration and browser results.
 
 ---
 
