@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Discover considered essentials and modern menswear at URBAN GENT. Shop shirts, tees, denim, trousers and more.">
+  <title>URBAN GENT — Modern Menswear</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="announcement-bar">
+    <p>Complimentary shipping on orders over ₹2,999 <span aria-hidden="true">·</span> Thoughtfully made, made to last</p>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <a class="brand" href="#home" aria-label="URBAN GENT home">
+        <span class="brand-name">URBAN GENT</span>
+        <span class="brand-caption">DRESS WITH INTENT</span>
+      </a>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#products" data-category-link="t-shirts">T-Shirts</a>
+        <a href="#products" data-category-link="shirts">Shirts</a>
+        <a href="#products" data-category-link="trousers">Trousers</a>
+        <a href="#products" data-category-link="jeans">Jeans</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Open product search" aria-expanded="false" aria-controls="search-panel">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+        <button class="icon-button cart-toggle" type="button" aria-label="Open shopping bag" aria-controls="cart-drawer">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="search-panel" hidden>
+      <form class="search-form" role="search" id="search-form">
+        <label class="sr-only" for="product-search">Search products</label>
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="product-search" name="q" type="search" placeholder="Search for a style..." autocomplete="off">
+        <button class="search-close icon-button" type="button" aria-label="Close search">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&amp;fit=crop&amp;w=2200&amp;q=85"
+        alt="A sharply dressed man in a refined neutral-toned outfit"
+        fetchpriority="high">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE NEW SEASON / 2025</p>
+        <h1 id="hero-title">DRESS BETTER.<br>LIVE BETTER.</h1>
+        <p class="hero-copy">Discover the latest trends in modern men's fashion.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#products">Shop Now <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline-light" href="#categories">Explore Collection</a>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#categories">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="section category-section" id="categories" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR FIT</p>
+          <h2 id="categories-title">Shop by category</h2>
+        </div>
+        <a class="text-link" href="#products">View all products <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#products" data-category-link="t-shirts">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Neutral cotton T-shirt" loading="lazy">
+          <span class="category-overlay"><span>T-Shirts</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="category-card" href="#products" data-category-link="casual-shirts">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Casual shirt in a natural fabric" loading="lazy">
+          <span class="category-overlay"><span>Casual Shirts</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="category-card" href="#products" data-category-link="formal-shirts">
+          <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Classic formal menswear" loading="lazy">
+          <span class="category-overlay"><span>Formal Shirts</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="category-card" href="#products" data-category-link="jeans">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Classic blue denim jeans" loading="lazy">
+          <span class="category-overlay"><span>Jeans</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="category-card" href="#products" data-category-link="trousers">
+          <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Tailored trousers in a neutral shade" loading="lazy">
+          <span class="category-overlay"><span>Trousers</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+        <a class="category-card" href="#products" data-category-link="jackets">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=760&amp;q=80" alt="Modern men's jacket" loading="lazy">
+          <span class="category-overlay"><span>Jackets</span><span class="category-cta">Shop now <span aria-hidden="true">↗</span></span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="editorial-banner" id="new-arrivals" aria-labelledby="new-arrivals-title">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Modern menswear styled for the new season" loading="lazy">
+      <div class="editorial-content">
+        <p class="eyebrow">A FRESH PERSPECTIVE</p>
+        <h2 id="new-arrivals-title">New season.<br>New standards.</h2>
+        <p>Easy layers, thoughtful details, and pieces that go wherever you do.</p>
+        <a class="button button-dark" href="#products">Discover new arrivals <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products" aria-labelledby="products-title">
+      <div class="section-heading products-heading">
+        <div>
+          <p class="eyebrow">THE URBAN GENT EDIT</p>
+          <h2 id="products-title">Featured pieces</h2>
+        </div>
+        <div class="product-controls">
+          <label class="sr-only" for="category-filter">Filter products by category</label>
+          <select id="category-filter" name="category">
+            <option value="all">All products</option>
+            <option value="t-shirts">T-Shirts</option>
+            <option value="casual-shirts">Casual Shirts</option>
+            <option value="formal-shirts">Formal Shirts</option>
+            <option value="shirts">All Shirts</option>
+            <option value="jeans">Jeans</option>
+            <option value="trousers">Trousers</option>
+            <option value="jackets">Jackets</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="results-message" id="results-message" aria-live="polite"></p>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-product-id="ug-101" data-category="t-shirts" data-name="Essential Cotton Crew Tee" data-price="1299" data-original-price="1799" data-rating="4.8">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Essential Cotton Crew Tee">
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Essential cotton crew-neck T-shirt" loading="lazy">
+            </a>
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Essential Cotton Crew Tee to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Essential Cotton Crew Tee</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span></div>
+            <p class="product-category">T-Shirts</p>
+            <p class="product-price"><span>₹1,299</span><del>₹1,799</del><span class="discount">28% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-102" data-category="casual-shirts" data-name="Linen Blend Resort Shirt" data-price="2499" data-original-price="3299" data-rating="4.7">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Linen Blend Resort Shirt">
+              <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Lightweight linen blend button-up shirt" loading="lazy">
+            </a>
+            <span class="product-badge product-badge-sale">New</span>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Linen Blend Resort Shirt to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Linen Blend Resort Shirt</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.7</span></div>
+            <p class="product-category">Casual Shirts</p>
+            <p class="product-price"><span>₹2,499</span><del>₹3,299</del><span class="discount">24% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-103" data-category="jeans" data-name="Straight Fit Indigo Jeans" data-price="2799" data-original-price="3799" data-rating="4.9">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Straight Fit Indigo Jeans">
+              <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Straight-fit indigo denim jeans" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Straight Fit Indigo Jeans to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Straight Fit Indigo Jeans</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</span></div>
+            <p class="product-category">Jeans</p>
+            <p class="product-price"><span>₹2,799</span><del>₹3,799</del><span class="discount">26% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-104" data-category="trousers" data-name="Relaxed Pleated Trouser" data-price="2599" data-original-price="3499" data-rating="4.6">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Relaxed Pleated Trouser">
+              <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Relaxed tailored trouser in a muted color" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Relaxed Pleated Trouser to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Relaxed Pleated Trouser</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.6</span></div>
+            <p class="product-category">Trousers</p>
+            <p class="product-price"><span>₹2,599</span><del>₹3,499</del><span class="discount">26% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-105" data-category="formal-shirts" data-name="The Modern Oxford Shirt" data-price="2299" data-original-price="2999" data-rating="4.8">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view The Modern Oxford Shirt">
+              <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Modern Oxford shirt with a crisp collar" loading="lazy">
+            </a>
+            <span class="product-badge">Bestseller</span>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add The Modern Oxford Shirt to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>The Modern Oxford Shirt</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span></div>
+            <p class="product-category">Formal Shirts</p>
+            <p class="product-price"><span>₹2,299</span><del>₹2,999</del><span class="discount">23% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-106" data-category="jackets" data-name="Utility Overshirt Jacket" data-price="3999" data-original-price="4999" data-rating="4.7">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Utility Overshirt Jacket">
+              <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Utility-inspired jacket with clean lines" loading="lazy">
+            </a>
+            <span class="product-badge product-badge-sale">New</span>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Utility Overshirt Jacket to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Utility Overshirt Jacket</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.7</span></div>
+            <p class="product-category">Jackets</p>
+            <p class="product-price"><span>₹3,999</span><del>₹4,999</del><span class="discount">20% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-107" data-category="t-shirts" data-name="Heavyweight Boxy Tee" data-price="1499" data-original-price="1999" data-rating="4.5">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Heavyweight Boxy Tee">
+              <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Relaxed-fit heavyweight cotton T-shirt" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Heavyweight Boxy Tee to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Heavyweight Boxy Tee</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.5</span></div>
+            <p class="product-category">T-Shirts</p>
+            <p class="product-price"><span>₹1,499</span><del>₹1,999</del><span class="discount">25% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-108" data-category="casual-shirts" data-name="Textured Weekend Shirt" data-price="2199" data-original-price="2899" data-rating="4.6">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Textured Weekend Shirt">
+              <img src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Textured shirt styled for a relaxed weekend" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Textured Weekend Shirt to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Textured Weekend Shirt</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.6</span></div>
+            <p class="product-category">Casual Shirts</p>
+            <p class="product-price"><span>₹2,199</span><del>₹2,899</del><span class="discount">24% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-109" data-category="jeans" data-name="Everyday Tapered Denim" data-price="2699" data-original-price="3599" data-rating="4.7">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Everyday Tapered Denim">
+              <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Everyday tapered-fit denim jeans" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Everyday Tapered Denim to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Everyday Tapered Denim</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.7</span></div>
+            <p class="product-category">Jeans</p>
+            <p class="product-price"><span>₹2,699</span><del>₹3,599</del><span class="discount">25% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-110" data-category="trousers" data-name="Everyday Chino Trouser" data-price="2399" data-original-price="3199" data-rating="4.4">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Everyday Chino Trouser">
+              <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Versatile everyday chino trousers" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Everyday Chino Trouser to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Everyday Chino Trouser</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.4</span></div>
+            <p class="product-category">Trousers</p>
+            <p class="product-price"><span>₹2,399</span><del>₹3,199</del><span class="discount">25% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-111" data-category="formal-shirts" data-name="Easy-Care Poplin Shirt" data-price="1999" data-original-price="2699" data-rating="4.5">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view Easy-Care Poplin Shirt">
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Clean, easy-care poplin shirt" loading="lazy">
+            </a>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add Easy-Care Poplin Shirt to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>Easy-Care Poplin Shirt</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.5</span></div>
+            <p class="product-category">Formal Shirts</p>
+            <p class="product-price"><span>₹1,999</span><del>₹2,699</del><span class="discount">26% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-product-id="ug-112" data-category="jackets" data-name="City Bomber Jacket" data-price="4499" data-original-price="5999" data-rating="4.8">
+          <div class="product-image-wrap">
+            <a class="product-image-link" href="#quick-view" data-action="quick-view" aria-label="Quick view City Bomber Jacket">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Contemporary bomber jacket for city wear" loading="lazy">
+            </a>
+            <span class="product-badge product-badge-sale">Limited offer</span>
+            <button class="wishlist-button" type="button" data-action="wishlist" aria-label="Add City Bomber Jacket to wishlist" aria-pressed="false"><i class="fa-regular fa-heart" aria-hidden="true"></i></button>
+            <button class="quick-view-button" type="button" data-action="quick-view">Quick view</button>
+          </div>
+          <div class="product-info">
+            <div class="product-title-row"><h3>City Bomber Jacket</h3><span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</span></div>
+            <p class="product-category">Jackets</p>
+            <p class="product-price"><span>₹4,499</span><del>₹5,999</del><span class="discount">25% off</span></p>
+            <button class="button button-add" type="button" data-action="add-to-cart">Add to bag</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-results" id="empty-results" hidden>No pieces match your search. Try another style or category.</p>
+      <div class="center-action"><a class="button button-dark" href="#products">Explore all pieces <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="offer-banner" aria-labelledby="offer-title">
+      <div class="offer-content">
+        <p class="eyebrow">A LITTLE SOMETHING EXTRA</p>
+        <h2 id="offer-title">Good style.<br>Better value.</h2>
+        <p>Enjoy 15% off your first order when you join the URBAN GENT list.</p>
+        <a class="button button-light" href="#newsletter">Get your offer <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="offer-note"><span>15%</span><small>OFF YOUR<br>FIRST ORDER</small></div>
+    </section>
+
+    <section class="section benefits-section" aria-labelledby="benefits-title">
+      <div class="section-heading section-heading-centered">
+        <div>
+          <p class="eyebrow">THE URBAN GENT DIFFERENCE</p>
+          <h2 id="benefits-title">Made for the way you move</h2>
+        </div>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <span class="benefit-icon"><i class="fa-solid fa-shirt" aria-hidden="true"></i></span>
+          <h3>Considered quality</h3>
+          <p>Dependable fabrics and thoughtful details, selected to feel good and wear well.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><i class="fa-solid fa-box" aria-hidden="true"></i></span>
+          <h3>Easy delivery</h3>
+          <p>Complimentary shipping on qualifying orders, with clear updates from us to you.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i></span>
+          <h3>Simple returns</h3>
+          <p>Changed your mind? Our straightforward return process makes it easy to get the right fit.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+          <h3>Here to help</h3>
+          <p>Real support for sizing, orders, and anything else you need along the way.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonial-section" aria-labelledby="testimonial-title">
+      <div class="testimonial-inner">
+        <p class="eyebrow">KIND WORDS, WELL WORN</p>
+        <h2 id="testimonial-title">A better kind of everyday.</h2>
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“The fit is spot on, the fabric feels premium, and everything works with what I already own. These have become my go-to pieces.”</blockquote>
+        <p class="testimonial-author">ARJUN M. <span>· VERIFIED CUSTOMER</span></p>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="newsletter-copy">
+        <p class="eyebrow">GOOD THINGS, OCCASIONALLY</p>
+        <h2 id="newsletter-title">A more considered inbox.</h2>
+        <p>New arrivals, thoughtful style notes, and 15% off your first order.</p>
+      </div>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <label class="sr-only" for="newsletter-email">Your email address</label>
+        <div class="newsletter-input-row">
+          <input id="newsletter-email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" required>
+          <button class="button button-dark" type="submit">Sign me up <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="form-message" id="newsletter-message" aria-live="polite"></p>
+        <p class="privacy-note">By subscribing, you agree to receive updates from URBAN GENT. Unsubscribe anytime.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-main">
+      <div class="footer-brand-column">
+        <a class="brand brand-footer" href="#home" aria-label="URBAN GENT home">
+          <span class="brand-name">URBAN GENT</span>
+          <span class="brand-caption">DRESS WITH INTENT</span>
+        </a>
+        <p>Modern essentials for a life well lived. Considered menswear, made for every day.</p>
+        <div class="social-links" aria-label="Follow URBAN GENT">
+          <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="https://www.pinterest.com/" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>Explore</h2>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#products">Bestsellers</a>
+        <a href="#categories">Collections</a>
+        <a href="#products">Special Offers</a>
+      </div>
+      <div class="footer-column">
+        <h2>Need a hand?</h2>
+        <a href="mailto:hello@urbangent.in">hello@urbangent.in</a>
+        <a href="tel:+918001234567">+91 800 123 4567</a>
+        <a href="#contact">Shipping &amp; returns</a>
+        <a href="#contact">FAQs</a>
+      </div>
+      <div class="footer-column footer-contact">
+        <h2>Get in touch</h2>
+        <p>Monday–Saturday<br>10:00 AM–6:00 PM IST</p>
+        <p>Made for wherever life takes you.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="current-year">2025</span> URBAN GENT. All rights reserved.</p>
+      <div class="footer-legal"><a href="#contact">Privacy</a><a href="#contact">Terms</a></div>
+      <p>INR ₹ <span aria-hidden="true">·</span> India</p>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="drawer-header">
+      <div><p class="eyebrow">YOUR EDIT</p><h2 id="cart-title">Shopping bag <span id="cart-heading-count">(0)</span></h2></div>
+      <button class="icon-button cart-close" type="button" aria-label="Close shopping bag"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items" aria-live="polite">
+      <p class="cart-empty">Your bag is looking a little light.<br><a href="#products">Explore the collection <span aria-hidden="true">↗</span></a></p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="button button-dark checkout-button" type="button" disabled>Continue to checkout <span aria-hidden="true">→</span></button>
+      <a class="continue-shopping" href="#products">Continue shopping</a>
+    </div>
+  </aside>
+
+  <dialog class="quick-view-modal" id="quick-view-modal" aria-labelledby="quick-view-title">
+    <button class="icon-button modal-close" type="button" aria-label="Close quick view"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <div class="quick-view-content" id="quick-view-content"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
